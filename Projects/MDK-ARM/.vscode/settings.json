@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "stm32f4xx_hal.h": "c",
+        "adxl.h": "c",
+        "main.h": "c",
+        "string.h": "c",
+        "acc.h": "c",
+        "adxl355.h": "c",
+        "accelerometer.h": "c",
+        "param.h": "c",
+        "db.h": "c",
+        "math.h": "c",
+        "spi.h": "c",
+        "calculation.h": "c"
+    }
+}
